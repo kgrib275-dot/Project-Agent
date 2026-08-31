@@ -1,0 +1,4 @@
+@echo off
+"%LOCALAPPDATA%\Microsoft\WindowsApps\wt.exe" --window new nt --title "GraphRAG-Backend" -d "C:\Users\USER\Desktop\Project Agent\aipartner\P_01\.claude\worktrees\apartment-graphrag" -- powershell -NoExit -Command "& 'C:\Users\USER\AppData\Local\Programs\Python\Python312\python.exe' -m uvicorn demo.mock_server:app --port 8000" ; nt --title "GraphRAG-Frontend" -d "C:\Users\USER\Desktop\Project Agent\aipartner\P_01\.claude\worktrees\apartment-graphrag\demo" -- powershell -NoExit -Command "& 'C:\Users\USER\AppData\Local\Programs\Python\Python312\python.exe' -m streamlit run app.py --server.address 192.168.14.222 --server.port 2001" ; nt --title "GraphRAG-Claude" -d "C:\Users\USER\Desktop\Project Agent\aipartner\P_01\.claude\worktrees\apartment-graphrag\demo" -- powershell -NoExit -ExecutionPolicy Bypass -Command "& 'C:\Users\USER\AppData\Roaming\npm\claude.cmd'"
+timeout /t 5 /nobreak > nul
+start "" "http://192.168.14.222:2001"

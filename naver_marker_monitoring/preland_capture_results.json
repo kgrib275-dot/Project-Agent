@@ -1,0 +1,415 @@
+[
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/style/deployed/a43dbb94-81de-4bc7-8275-921c9961620a/sprite/1780478050.png",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "POST",
+    "url": "https://pre.land.naver.com/api/user/recentView",
+    "status": 200,
+    "postData": "{\"page\":0,\"limit\":8,\"userChannelType\":\"PC\"}",
+    "body": "{\"isSuccess\":true,\"result\":{\"hasNextPage\":false,\"totalCount\":0,\"list\":[]}}"
+  },
+  {
+    "method": "POST",
+    "url": "https://pre.land.naver.com/api/user/auth",
+    "status": 200,
+    "postData": null,
+    "body": "{\"isSuccess\":false,\"result\":{\"isLogin\":false,\"userId\":\"\"}}"
+  },
+  {
+    "method": "POST",
+    "url": "https://pre.land.naver.com/api/complex/schedule",
+    "status": 200,
+    "postData": "{\"build_dtl_cd\":\"6028430\",\"supp_cd\":\"9048429\"}",
+    "body": "{\"isSuccess\":true,\"result\":{\"list\":[{\"schdl_cd\":\"101\",\"schdl_code\":\"입주자모집공고\",\"start_ymd\":\"2026-06-05\",\"end_ymd\":\"\"},{\"schdl_cd\":\"701\",\"schdl_code\":\"사후접수모집공고\",\"start_ymd\":\"2026-07-14\",\"end_ymd\":\"2026-07-14\"},{\"schdl_cd\":\"711\",\"schdl_code\":\"사후청약접수\",\"start_ymd\":\"2026-07-20\",\"end_ymd\":\"2026-07-20\"},{\"schdl_cd\":\"721\",\"schdl_code\":\"사후접수당첨자발표\",\"start_ymd\":\"2026-07-23\",\"end_ymd\":\"2026-07-23\"},{\"schdl_cd\":\"731\",\"schdl_code\":\"사후접수당첨자계약\",\"start_ymd\":\"2026-07-29\",\"end_ymd\":\"2026-07-29\"}]}}"
+  },
+  {
+    "method": "POST",
+    "url": "https://pre.land.naver.com/api/complex/detail",
+    "status": 200,
+    "postData": "{\"build_dtl_cd\":\"6028430\",\"supp_cd\":\"9048429\"}",
+    "body": "{\"isSuccess\":true,\"result\":{\"build_dtl_cd\":6028430,\"supp_cd\":9048429,\"build_nm\":\"백석시그니처자이1단지\",\"bubdong_code\":\"4413310300\",\"address\":\"충청남도 천안시 서북구 백석동\",\"detail_addr\":\"92-7번지 일원 (천안백석5지구 1BL)\",\"min_price\":384400000,\"max_price\":676000000,\"supp_bclass\":\"G\",\"bclass\":\"IA01\",\"bclass_nm\":\"아파트\",\"supp_proc_step\":\"C12\",\"supp_proc_step_nm\":\"분양중\",\"supp_sclass\":\"민간분양\",\"dong_cnt\":9,\"min_flr_cnt\":20,\"max_flr_cnt\":28,\"min_size\":78.94,\"max_size\":151.94,\"cmpy_nm\":\" 지에스건설(주)\",\"sell_office_phone\":\"1833-2270\",\"house_supp_cnt\":252,\"total_house_cnt\":854,\"heat_method\":\"개별난방\",\"parking_cnt\":1196,\"parking_per_cnt\":1.4,\"recruit_date\":\"2026-06-05\",\"mvi_date\":\"2029-09\",\"bankbook_info\":\"\",\"pyper_price\":17426179,\"deny_mnpl_end_yn\":\"N\",\"build_point\":\"천안백석5도시개발사업 1BL\",\"bunyang_url\":\"https://xi.co.kr/bs\",\"homepage\":\"http://www.xi.co.kr/\",\"homepage_btn_url\":\"\",\"homepage_btn_use_yn\":\"N\",\"new_notif_info_url\":\"//naver-file.ebunyang.co.kr/files/naver_bunyang/pdf/60284/uploadfile_202607145788121.pdf\",\"site_btn_text\":\"\",\"schdl_info\":{\"schdl_cd\":\"731\",\"schdl_title\":\"사후접수당첨자계약\",\"start_date\":\"2026-07-29\",\"end_date\":\"2026-07-29\"},\"provide_contents_useyn\":\"N\",\"provide_contents_icon\":\"\",\"is_favorite\":false,\"is_alarm\":false,\"xpos\":\"127.118043\",\"ypos\":\"36.8288768\",\"tab_info\":[\"DETAIL\",\"SCALE\",\"SCHOOL\"],\"ad_agency_info\":{},\"ad_banner_info\":{}}}"
+  },
+  {
+    "method": "POST",
+    "url": "https://pre.land.naver.com/api/complex/view",
+    "status": 400,
+    "postData": "{\"build_dtl_cd\":\"6028430\",\"supp_cd\":\"9048429\",\"userChannelType\":\"PC\"}",
+    "body": "{\"isSuccess\":false,\"statusCode\":400,\"errorCode\":\"BAD_REQUEST\",\"message\":\"\"}"
+  },
+  {
+    "method": "POST",
+    "url": "https://pre.land.naver.com/api/complex/short-form",
+    "status": 200,
+    "postData": "{\"build_dtl_cd\":\"6028430\"}",
+    "body": "{\"isSuccess\":true,\"result\":{\"main_slogan\":\"\",\"sub_slogan\":\"\",\"total_count\":0,\"list\":[]}}"
+  },
+  {
+    "method": "POST",
+    "url": "https://pre.land.naver.com/api/complex/nearby",
+    "status": 200,
+    "postData": "{\"build_dtl_cd\":\"6028430\",\"supp_cd\":\"9048429\",\"bubdong_code\":\"4413310300\",\"bclass\":\"IA01\"}",
+    "body": "{\"isSuccess\":true,\"result\":{\"total_count\":3,\"list\":[{\"build_dtl_cd\":6028431,\"supp_cd\":9048430,\"build_nm\":\"백석시그니처자이2단지\",\"bubdong_code\":\"4413310300\",\"address\":\"충청남도 천안시 서북구 백석동\",\"min_price\":523900000,\"max_price\":583900000,\"supp_bclass\":\"G\",\"bclass\":\"IA01\",\"bclass_nm\":\"아파트\",\"supp_proc_step\":\"C12\",\"supp_proc_step_nm\":\"분양중\",\"supp_sclass\":\"민간분양\",\"house_supp_cnt\":261,\"total_house_cnt\":320,\"recruit_date\":\"2026-06-05\",\"pyper_price\":17253545,\"preview_image\":\"\",\"schdl_info\":{\"schdl_cd\":\"731\",\"schdl_title\":\"사후접수당첨자계약\",\"start_date\":\"2026-07-29\",\"end_date\":\"2026-07-29\"},\"provide_contents_icon\":\"\",\"is_favorite\":false,\"is_alarm\":false,\"xpos\":\"127.1168172\",\"ypos\":\"36.826903\"},{\"build_dtl_cd\":6026071,\"supp_cd\":9048458,\"build_nm\":\"아산배방금강펜테리움센트럴파크\",\"bubdong_code\":\"4420025300\",\"address\":\"충청남도 아산시 배방읍\",\"min_price\":472000000,\"max_price\":472000000,\"supp_bclass\":\"G\",\"bclass\":\"IA01\",\"bclass_nm\":\"아파트\",\"supp_proc_step\":\"C12\",\"supp_proc_step_nm\":\"분양중\",\"supp_sclass\":\"민간분양\",\"house_supp_cnt\":1,\"total_house_cnt\":438,\"recruit_date\":\"2024-08-09\",\"pyper_price\":13852551,\"preview_image\":\"\",\"schdl_info\":{\"schdl_cd\":\"721\",\"schdl_title\":\"사후접수당첨자발표\",\"start_date\":\"2026-07-30\",\"end_date\":\"2026-07-30\"},\"provide_contents_icon\":\"\",\"is_favorite\":false,\"is_alarm\":false,\"xpos\":\"127.0978408\",\"ypos\":\"36.7808854\"},{\"build_dtl_cd\":6028560,\"supp_cd\":9048478,\"build_nm\":\"아산테크노밸리더원7차\",\"bubdong_code\":\"4420036000\",\"address\":\"충청남도 아산시 둔포면\",\"min_price\":373000000,\"max_price\":427000000,\"supp_bclass\":\"G\",\"bclass\":\"IA01\",\"bclass_nm\":\"아파트\",\"supp_proc_step\":\"C12\",\"supp_proc_step_nm\":\"분양중\",\"supp_sclass\":\"민간분양\",\"house_supp_cnt\":622,\"total_house_cnt\":622,\"recruit_date\":\"2026-07-27\",\"pyper_price\":12666556,\"preview_image\":\"//naver-file.ebunyang.co.kr/files/naver_bunyang/img/60285/mobile/uploadfile_202607273501764_500_276.jpg\",\"schdl_info\":{\"schdl_cd\":\"300\",\"schdl_title\":\"특별공급청약접수\",\"start_date\":\"2026-08-03\",\"end_date\":\"2026-08-03\"},\"provide_contents_icon\":\"\",\"is_favorite\":false,\"is_alarm\":false,\"xpos\":\"127.0499525\",\"ypos\":\"36.9227934\"}]}}"
+  },
+  {
+    "method": "POST",
+    "url": "https://pre.land.naver.com/api/complex/school",
+    "status": 200,
+    "postData": "{\"build_dtl_cd\":\"6028430\"}",
+    "body": "{\"isSuccess\":true,\"result\":{\"school_code\":\"N100002873\",\"school_name\":\"천안한들초등학교\",\"sido\":\"충청남도\",\"gugun\":\"천안시 서북구\",\"address\":\"충청남도 천안시 서북구 한들1로 55-15\",\"bunyang_url\":\"\",\"homepage\":\"http://www.handeul.caees.kr/main.do\",\"tel\":\"041-551-5803\",\"edu_office_charge\":\"충청남도교육청\",\"operation_type\":\"공립\",\"establishment_type\":\"단설\",\"establishment_date\":\"2017-09-21\",\"student_info\":{\"base_date\":\"2026-05-31\",\"male_count\":309,\"female_count\":261,\"total_count\":570},\"employee_info\":{\"base_date\":\"2026-05-31\",\"male_teacher_count\":7,\"female_teacher_count\":42,\"total_teacher_count\":49,\"male_employee_count\":1,\"female_employee_count\":3},\"after_school_info\":{\"base_date\":\"2026-05-31\",\"program_count\":3,\"participant_count\":85},\"meal_info\":{\"base_date\":\"2026-05-31\",\"operation_type\":\"직영\",\"amount_per_student\":4073,\"last_year_support_student_count\":748,\"last_year_support_total_amount\":904758},\"library_info\":{\"base_date\":\"2026-05-31\",\"total_book_count\":26339,\"book_count_per_person\":46.2},\"counseling_info\":{\"base_date\":\"2026-05-31\",\"internal_count\":395,\"external_count\":17,\"total_count\":412},\"student_classroom_info\":{\"base_date\":\"2026-05-31\",\"sido_count_per\":11.1,\"sgg_count_per\":17.3,\"count_per\":19},\"student_teacher_info\":{\"base_date\":\"2026-05-31\",\"sido_count_per\":7,\"sgg_count_per\":11.4,\"count_per\":12},\"grade_info\":{\"base_date\":\"2026-05-31\",\"classroom_1\":4,\"classroom_2\":3,\"classroom_3\":4,\"classroom_4\":5,\"classroom_5\":5,\"classroom_6\":6,\"classroom_special\":3,\"classroom_touring\":0,\"student_1\":76,\"student_2\":62,\"student_3\":82,\"student_4\":101,\"student_5\":113,\"student_6\":119,\"student_special\":17,\"student_touring\":0},\"xpos\":\"127.118068\",\"ypos\":\"36.8255062\"}}"
+  },
+  {
+    "method": "POST",
+    "url": "https://pre.land.naver.com/api/region/view",
+    "status": 400,
+    "postData": "{\"legalDivisionNumber\":\"4413310300\",\"userChannelType\":\"PC\"}",
+    "body": "{\"isSuccess\":false,\"statusCode\":400,\"errorCode\":\"BAD_REQUEST\",\"message\":\"\"}"
+  },
+  {
+    "method": "POST",
+    "url": "https://pre.land.naver.com/api/region/userView",
+    "status": 400,
+    "postData": "{\"legalDivisionNumber\":\"4413310300\",\"userChannelType\":\"PC\"}",
+    "body": "{\"isSuccess\":false,\"statusCode\":400,\"errorCode\":\"BAD_REQUEST\",\"message\":\"\"}"
+  },
+  {
+    "method": "POST",
+    "url": "https://pre.land.naver.com/api/complex/scale",
+    "status": 200,
+    "postData": "{\"build_dtl_cd\":\"6028430\",\"supp_cd\":\"9048429\"}",
+    "body": "{\"isSuccess\":true,\"result\":{\"total_count\":3,\"list\":[{\"build_dtl_cd\":6028430,\"supp_cd\":9048429,\"py_cd\":8502014,\"supp_bclass\":\"G\",\"bclass\":\"IA01\",\"bclass_nm\":\"아파트\",\"py_nm\":\"78\",\"house_supp_cnt\":21,\"supp_price\":408400000,\"deposit_price\":0,\"month_rent_price\":0,\"acq_tax_price\":4490000,\"room_info\":\"\",\"dtl_info\":\"\",\"supp_size\":78.94,\"use_area_size\":59.99,\"contr_size\":120.41,\"land_share_size\":31.8,\"hallway_str\":\"계단식\",\"room_cnt\":3,\"bathroom_cnt\":2,\"deny_mnpl_end_date\":\"\",\"py_sr_rate\":0,\"py_sr_point_avg\":0,\"subsr_before_hseh_cnt\":0,\"py_before_sr_rate\":0,\"subsr_after_hseh_cnt\":0,\"py_after_sr_rate\":0,\"grpl_url\":\"\",\"grpl_url2\":\"//naver-file.ebunyang.co.kr/files/naver_bunyang/plan/60284/wm/uploadfile_202607065954405_729_534.jpg\",\"video_url\":\"\",\"vr_url\":\"\",\"payment_plan_info\":{\"contr_price1\":5000000,\"contr_pay_date1\":\"계약시\",\"contr_price2\":35840000,\"contr_pay_date2\":\"계약후 1개월이내\",\"contr_price3\":0,\"contr_pay_date3\":\"\",\"midd_pay_price1\":40840000,\"midd_pay_date1\":\"2026-12-10\",\"midd_pay_price2\":40840000,\"midd_pay_date2\":\"2027-05-10\",\"midd_pay_price3\":40840000,\"midd_pay_date3\":\"2027-09-10\",\"midd_pay_price4\":40840000,\"midd_pay_date4\":\"2028-09-10\",\"midd_pay_price5\":40840000,\"midd_pay_date5\":\"2028-12-10\",\"midd_pay_price6\":40840000,\"midd_pay_date6\":\"2029-03-10\",\"midd_pay_price7\":0,\"midd_pay_date7\":\"\",\"midd_pay_price8\":0,\"midd_pay_date8\":\"\",\"balance_price\":122520000,\"balance_pay_date\":\"입주지정일\"}},{\"build_dtl_cd\":6028430,\"supp_cd\":9048429,\"py_cd\":8502344,\"supp_bclass\":\"G\",\"bclass\":\"IA01\",\"bclass_nm\":\"아파트\",\"py_nm\":\"110A\",\"house_supp_cnt\":179,\"supp_price\":583900000,\"deposit_price\":0,\"month_rent_price\":0,\"acq_tax_price\":6420000,\"room_info\":\"\",\"dtl_info\":\"\",\"supp_size\":110.27,\"use_area_size\":84.99,\"contr_size\":169.03,\"land_share_size\":45.05,\"hallway_str\":\"계단식\",\"room_cnt\":3,\"bathroom_cnt\":2,\"deny_mnpl_end_date\":\"\",\"py_sr_rate\":0,\"py_sr_point_avg\":0,\"subsr_before_hseh_cnt\":0,\"py_before_sr_rate\":0,\"subsr_after_hseh_cnt\":0,\"py_after_sr_rate\":0,\"grpl_url\":\"\",\"grpl_url2\":\"//naver-file.ebunyang.co.kr/files/naver_bunyang/plan/60284/wm/uploadfile_202607065990525_729_534.jpg\",\"video_url\":\"\",\"vr_url\":\"\",\"payment_plan_info\":{\"contr_price1\":5000000,\"contr_pay_date1\":\"계약시\",\"contr_price2\":53390000,\"contr_pay_date2\":\"계약후 1개월이내\",\"contr_price3\":0,\"contr_pay_date3\":\"\",\"midd_pay_price1\":58390000,\"midd_pay_date1\":\"2026-12-10\",\"midd_pay_price2\":58390000,\"midd_pay_date2\":\"2027-05-10\",\"midd_pay_price3\":58390000,\"midd_pay_date3\":\"2027-09-10\",\"midd_pay_price4\":58390000,\"midd_pay_date4\":\"2028-09-10\",\"midd_pay_price5\":58390000,\"midd_pay_date5\":\"2028-12-10\",\"midd_pay_price6\":58390000,\"midd_pay_date6\":\"2029-03-10\",\"midd_pay_price7\":0,\"midd_pay_date7\":\"\",\"midd_pay_price8\":0,\"midd_pay_date8\":\"\",\"balance_price\":175170000,\"balance_pay_date\":\"입주지정일\"}},{\"build_dtl_cd\":6028430,\"supp_cd\":9048429,\"py_cd\":8502347,\"supp_bclass\":\"G\",\"bclass\":\"IA01\",\"bclass_nm\":\"아파트\",\"py_nm\":\"129\",\"house_supp_cnt\":52,\"supp_price\":676000000,\"deposit_price\":0,\"month_rent_price\":0,\"acq_tax_price\":12580000,\"room_info\":\"\",\"dtl_info\":\"\",\"supp_size\":129.26,\"use_area_size\":99.39,\"contr_size\":197.97,\"land_share_size\":52.69,\"hallway_str\":\"계단식\",\"room_cnt\":3,\"bathroom_cnt\":2,\"deny_mnpl_end_date\":\"\",\"py_sr_rate\":0,\"py_sr_point_avg\":0,\"subsr_before_hseh_cnt\":0,\"py_before_sr_rate\":0,\"subsr_after_hseh_cnt\":0,\"py_after_sr_rate\":0,\"grpl_url\":\"\",\"grpl_url2\":\"//naver-file.ebunyang.co.kr/files/naver_bunyang/plan/60284/wm/uploadfile_202607065972966_729_534.jpg\",\"video_url\":\"\",\"vr_url\":\"\",\"payment_plan_info\":{\"contr_price1\":5000000,\"contr_pay_date1\":\"계약시\",\"contr_price2\":62600000,\"contr_pay_date2\":\"계약후 1개월이내\",\"contr_price3\":0,\"contr_pay_date3\":\"\",\"midd_pay_price1\":67600000,\"midd_pay_date1\":\"2026-12-10\",\"midd_pay_price2\":67600000,\"midd_pay_date2\":\"2027-05-10\",\"midd_pay_price3\":67600000,\"midd_pay_date3\":\"2027-09-10\",\"midd_pay_price4\":67600000,\"midd_pay_date4\":\"2028-09-10\",\"midd_pay_price5\":67600000,\"midd_pay_date5\":\"2028-12-10\",\"midd_pay_price6\":67600000,\"midd_pay_date6\":\"2029-03-10\",\"midd_pay_price7\":0,\"midd_pay_date7\":\"\",\"midd_pay_price8\":0,\"mi...[truncated]"
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/style/deployed/a43dbb94-81de-4bc7-8275-921c9961620a/PCWeb_Real.json",
+    "status": 200,
+    "postData": null,
+    "body": "{\"name\":\"[NCP_PC통합]Hybrid_real\",\"metadata\":{\"mapbox:autocomposite\":false,\"mapbox:type\":\"template\",\"maputnik:renderer\":\"mbgljs\",\"openmaptiles:mapbox:owner\":\"openmaptiles\",\"openmaptiles:mapbox:source:url\":\"mapbox://openmaptiles.4qljc88t\",\"openmaptiles:version\":\"3.x\",\"map-types\":{\"basic\":{\"categories\":{\"default\":[\"default_basic\"],\"ad\":[\"overlay_poi_basic_ad\"],\"ad&indoor\":[\"overlay_poi_indoor_ad\"],\"overlay\":[\"overlay_basic\",\"overlay_mountain_basic\"],\"poi\":[\"overlay_poi_basic\",\"overlay_raster_poi_basic\"],\"transit_subway\":[\"transit_basic_rail\"],\"cctv\":[\"cctv\"],\"panorama\":[\"streetview\",\"airview\",\"waterview\",\"indoorview\"],\"ctt\":[\"ctt\"],\"indoor\":[\"indoor\"],\"indoor_poi\":[\"overlay_poi_indoor\"],\"indoorgnd\":[\"indoorgnd_basic\"],\"transit_bus\":[\"transit_common_basic\"],\"bike\":[\"bike\"],\"mountain\":[\"mountain\",\"mountain_basic\"],\"landparcel\":[\"landparcel_basic\"],\"realty\":[\"realty_basic\"]}},\"satellite\":{\"categories\":{\"default\":[\"default_satellite\"],\"overlay\":[\"overlay_satellite\"],\"poi\":[],\"cctv\":[\"cctv\"],\"panorama\":[\"streetview\",\"airview\",\"waterview\"],\"ctt\":[\"ctt\"],\"transit_subway\":[\"transit_satellite_rail\"],\"transit_bus\":[\"transit_common_satellite\"],\"bike\":[\"bike\"],\"mountain\":[\"mountain\",\"mountain_satellite\"],\"landparcel\":[\"landparcel_satellite\",\"!overlay_poi_satellite\"]}},\"satellite_overlay\":{\"categories\":{\"default\":[\"satellite_overlay_tile\"],\"overlay\":[\"overlay_satellite\"],\"poi\":[\"overlay_poi_satellite\",\"overlay_raster_poi_satellite\"],\"cctv\":[\"cctv\"],\"panorama\":[\"streetview\",\"airview\",\"waterview\"],\"ctt\":[\"ctt\"],\"transit_subway\":[\"transit_satellite_rail\"],\"transit_bus\":[\"transit_common_satellite\"],\"bike\":[\"bike\"],\"mountain\":[\"mountain\",\"mountain_satellite\"],\"landparcel\":[\"landparcel_satellite_overlay\",\"!overlay_poi_satellite\"]}},\"terrain\":{\"categories\":{\"default\":[\"default_terrain\",\"canvas_terrain\"],\"overlay\":[\"overlay_terrain\",\"overlay_subway_terrain\",\"overlay_road_terrain\",\"building_terrain\",\"overlay_mountain_terrain\"],\"poi\":[\"overlay_poi_terrain\",\"overlay_raster_poi_terrain\"],\"transit_subway\":[\"transit_terrain_rail\"],\"cctv\":[\"cctv\"],\"panorama\":[\"streetview\",\"airview\",\"waterview\",\"indoorview\"],\"ctt\":[\"ctt\"],\"transit_bus\":[\"transit_common_terrain\"],\"indoor\":[\"indoor\"],\"indoorgnd\":[\"indoorgnd_terrain\"],\"indoor_poi\":[\"overlay_poi_indoor\"],\"bike\":[\"bike\"],\"mountain\":[\"mountain\",\"mountain_terrain\"],\"landparcel\":[\"landparcel_terrain\",\"!overlay_poi_terrain\"]}},\"dbasic\":{\"categories\":{\"default\":[\"default_dark\"],\"overlay\":[\"overlay_dark\",\"overlay_mountain_dark\"],\"poi\":[\"overlay_poi_dark\",\"overlay_raster_poi_dark\"],\"transit_subway\":[\"transit_dark_rail\"],\"cctv\":[\"cctv_dark\"],\"panorama\":[\"streetview_dark\",\"airview_dark\",\"waterview_dark\",\"indoorview_dark\"],\"ctt\":[\"dctt\"],\"transit_bus\":[\"transit_common_dark\"],\"indoor\":[\"indoor_dark\"],\"indoor_poi\":[\"overlay_poi_indoor_dark\"],\"indoorgnd\":[\"indoorgnd_basic_dark\"],\"bike\":[\"bike_dark\"],\"mountain\":[\"mountain_dark\"],\"landparcel\":[\"landparcel_dark\"]}}},\"mapVersion\":{\"openmaptiles\":1564153083820,\"panorama\":1569396890759,\"satellite_overlay\":1569491784387,\"airview\":1559700103207,\"cctv\":1569303034226,\"mountain\":1569466731603,\"bike\":1569226847864,\"landparcel\":1569577635523,\"bus\":1569582466128,\"osm_base\":1565671460732,\"naver4osm\":1569557528268,\"poi4osm\":1569809872033},\"fallback-glyphs\":\"https://map.pstatic.net/resource/api/v2/font/sdf/origin/{fontstack}/{range}.pbf\"},\"center\":[8.54806714892635,47.37180823552663],\"zoom\":12.241790506353492,\"bearing\":0,\"pitch\":0,\"sources\":{\"mountain\":{\"type\":\"vector\",\"url\":\"https://map.pstatic.net/nvbpc/wmts/standard_schema_mountain/getMetadata\"},\"satellite_overlay\":{\"type\":\"vector\",\"url\":\"https://map.pstatic.net/nvbpc/wmts/standard_schema_sat_local/getMetadata\"},\"poi4osm\":{\"type\":\"vector\",\"url\":\"https://map.pstatic.net/nvbpc/wmts/standard_schema_poi_local/getMetadata?buffered=false&metaData=dynamic-properties\"},\"ctt\":{\"type\":\"vector\",\"url\":\"https://map.pstatic.net/nvc/ctt/wmts/naver/getMetadata/v1\"},\"panorama\":{\"type\":\"vector\",\"url\":\"https://map.pstatic.net/nvbpc/wmts/panorama/getMetada...[truncated]"
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/nrs/api/v1/raster/terrain_rgb/metadata",
+    "status": 200,
+    "postData": null,
+    "body": "{\"name\":\"terrain_rgb\",\"bounds\":[-180.0,-85.0,180.0,85.0],\"scale\":1,\"scheme\":\"xyz\",\"formats\":[\"png\"],\"version\":\"1.00\",\"tilejson\":\"2.1.0\",\"minzoom\":0,\"maxzoom\":14,\"tiles\":[\"https://map.pstatic.net/nrs/api/v1/raster/terrain_rgb/{z}/{x}/{y}.png?version=1.00\"],\"raster_layers\":[{\"id\":\"main\",\"description\":\"RGB 형태 지형도\",\"minzoom\":0,\"maxzoom\":14}]}"
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/nrs/api/v1/raster/satellite/metadata",
+    "status": 200,
+    "postData": null,
+    "body": "{\"name\":\"satellite\",\"bounds\":[-180.0,-85.0,180.0,85.0],\"scale\":1,\"scheme\":\"xyz\",\"formats\":[\"jpg\",\"webp\"],\"version\":\"7.05\",\"tilejson\":\"2.1.0\",\"minzoom\":0,\"maxzoom\":18,\"tiles\":[\"https://map.pstatic.net/nrs/api/v1/raster/satellite/{z}/{x}/{y}.jpg?version=7.05\"],\"raster_layers\":[{\"id\":\"main\",\"description\":\"2024 data\",\"minzoom\":0,\"maxzoom\":18}]}"
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/style/deployed/a43dbb94-81de-4bc7-8275-921c9961620a/sprite/1780478050.json",
+    "status": 200,
+    "postData": null,
+    "body": "{\"l_dokdo\":{\"x\":0,\"y\":0,\"width\":137,\"height\":90,\"pixelRatio\":1.0},\"l_dokdo2\":{\"x\":137,\"y\":0,\"width\":137,\"height\":90,\"pixelRatio\":1.0},\"d_dokdo\":{\"x\":0,\"y\":90,\"width\":123,\"height\":90,\"pixelRatio\":1.0},\"d_dokdo2\":{\"x\":123,\"y\":90,\"width\":123,\"height\":90,\"pixelRatio\":1.0},\"d_lm_everland\":{\"x\":274,\"y\":0,\"width\":80,\"height\":115,\"pixelRatio\":1.0},\"l_lm_everland\":{\"x\":0,\"y\":180,\"width\":80,\"height\":115,\"pixelRatio\":1.0},\"d_lm_everland_four_season_garden\":{\"x\":80,\"y\":180,\"width\":80,\"height\":80,\"pixelRatio\":1.0},\"d_lm_everland_lost_valley\":{\"x\":160,\"y\":180,\"width\":80,\"height\":80,\"pixelRatio\":1.0},\"d_lm_everland_magic_tree\":{\"x\":240,\"y\":180,\"width\":80,\"height\":80,\"pixelRatio\":1.0},\"d_lm_everland_panda_world\":{\"x\":354,\"y\":0,\"width\":80,\"height\":80,\"pixelRatio\":1.0},\"d_lm_everland_rolling_x_train\":{\"x\":354,\"y\":80,\"width\":80,\"height\":80,\"pixelRatio\":1.0},\"d_lm_everland_rose_garden\":{\"x\":354,\"y\":160,\"width\":80,\"height\":80,\"pixelRatio\":1.0},\"d_lm_everland_t_express\":{\"x\":0,\"y\":295,\"width\":80,\"height\":80,\"pixelRatio\":1.0},\"d_lm_everland_thunder_falls\":{\"x\":80,\"y\":295,\"width\":80,\"height\":80,\"pixelRatio\":1.0},\"l_lm_everland_four_season_garden\":{\"x\":160,\"y\":295,\"width\":80,\"height\":80,\"pixelRatio\":1.0},\"l_lm_everland_lost_valley\":{\"x\":240,\"y\":295,\"width\":80,\"height\":80,\"pixelRatio\":1.0},\"l_lm_everland_magic_tree\":{\"x\":320,\"y\":295,\"width\":80,\"height\":80,\"pixelRatio\":1.0},\"l_lm_everland_panda_world\":{\"x\":434,\"y\":0,\"width\":80,\"height\":80,\"pixelRatio\":1.0},\"l_lm_everland_rolling_x_train\":{\"x\":434,\"y\":80,\"width\":80,\"height\":80,\"pixelRatio\":1.0},\"l_lm_everland_rose_garden\":{\"x\":434,\"y\":160,\"width\":80,\"height\":80,\"pixelRatio\":1.0},\"l_lm_everland_t_express\":{\"x\":434,\"y\":240,\"width\":80,\"height\":80,\"pixelRatio\":1.0},\"l_lm_everland_thunder_falls\":{\"x\":0,\"y\":375,\"width\":80,\"height\":80,\"pixelRatio\":1.0},\"d_lm_everland_amazon_express\":{\"x\":80,\"y\":375,\"width\":75,\"height\":80,\"pixelRatio\":1.0},\"d_lm_everland_safari_world\":{\"x\":155,\"y\":375,\"width\":75,\"height\":80,\"pixelRatio\":1.0},\"l_lm_everland_amazon_express\":{\"x\":230,\"y\":375,\"width\":75,\"height\":80,\"pixelRatio\":1.0},\"l_lm_everland_safari_world\":{\"x\":305,\"y\":375,\"width\":75,\"height\":80,\"pixelRatio\":1.0},\"d_n_gas_station_price_e1\":{\"x\":434,\"y\":320,\"width\":80,\"height\":48,\"pixelRatio\":1.0},\"d_n_gas_station_price_e1_lpg\":{\"x\":354,\"y\":240,\"width\":80,\"height\":48,\"pixelRatio\":1.0},\"d_n_gas_station_price_e1_self\":{\"x\":274,\"y\":115,\"width\":80,\"height\":48,\"pixelRatio\":1.0},\"d_n_gas_station_price_etc\":{\"x\":380,\"y\":375,\"width\":80,\"height\":48,\"pixelRatio\":1.0},\"d_n_gas_station_price_etc_lpg\":{\"x\":0,\"y\":455,\"width\":80,\"height\":48,\"pixelRatio\":1.0},\"d_n_gas_station_price_etc_self\":{\"x\":80,\"y\":455,\"width\":80,\"height\":48,\"pixelRatio\":1.0},\"d_n_gas_station_price_frugal\":{\"x\":160,\"y\":455,\"width\":80,\"height\":48,\"pixelRatio\":1.0},\"d_n_gas_station_price_frugal_lpg\":{\"x\":240,\"y\":455,\"width\":80,\"height\":48,\"pixelRatio\":1.0},\"d_n_gas_station_price_frugal_self\":{\"x\":320,\"y\":455,\"width\":80,\"height\":48,\"pixelRatio\":1.0},\"d_n_gas_station_price_gs\":{\"x\":400,\"y\":455,\"width\":80,\"height\":48,\"pixelRatio\":1.0},\"d_n_gas_station_price_gs_lpg\":{\"x\":514,\"y\":0,\"width\":80,\"height\":48,\"pixelRatio\":1.0},\"d_n_gas_station_price_gs_self\":{\"x\":514,\"y\":48,\"width\":80,\"height\":48,\"pixelRatio\":1.0},\"d_n_gas_station_price_hdoil\":{\"x\":514,\"y\":96,\"width\":80,\"height\":48,\"pixelRatio\":1.0},\"d_n_gas_station_price_hdoil_lpg\":{\"x\":514,\"y\":144,\"width\":80,\"height\":48,\"pixelRatio\":1.0},\"d_n_gas_station_price_hdoil_self\":{\"x\":514,\"y\":192,\"width\":80,\"height\":48,\"pixelRatio\":1.0},\"d_n_gas_station_price_ns\":{\"x\":514,\"y\":240,\"width\":80,\"height\":48,\"pixelRatio\":1.0},\"d_n_gas_station_price_ns_lpg\":{\"x\":514,\"y\":288,\"width\":80,\"height\":48,\"pixelRatio\":1.0},\"d_n_gas_station_price_ns_self\":{\"x\":514,\"y\":336,\"width\":80,\"height\":48,\"pixelRatio\":1.0},\"d_n_gas_station_price_sk\":{\"x\":514,\"y\":384,\"width\":80,\"height\":48,\"pixelRatio\":1.0},\"d_n_gas_station_price_sk_lpg\":{\"x\":514,\"y\":432,\"width\":80,\"height\":48,\"pixelRatio\":1.0},\"d_n_gas_station_price_sk_self\":{\"x\":0,\"y\":503,\"width\":80,\"height\":48,\"pixe...[truncated]"
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/0-255.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/8448-8703.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/12288-12543.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/48384-48639.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/44032-44287.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/44288-44543.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/44544-44799.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/45312-45567.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/45568-45823.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/45824-46079.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/46080-46335.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/46848-47103.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/47104-47359.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/47360-47615.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/47872-48127.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/48128-48383.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/48640-48895.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/49152-49407.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/49408-49663.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/49664-49919.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/50432-50687.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "POST",
+    "url": "https://pre.land.naver.com/api/map/complex",
+    "status": 200,
+    "postData": "{\"top\":\"127.10859355302341\",\"right\":\"36.82488029282159\",\"bottom\":\"127.12217784697822\",\"left\":\"36.8328730984278\",\"zoom\":\"15.848587811931848\",\"bclass\":\"\",\"supp_proc_step\":\"\",\"supp_sclass\":\"\",\"schdl_cd\":\"\",\"bankbook_info\":\"\",\"brand_cd\":\"\",\"min_price\":\"\",\"max_price\":\"\",\"min_scale\":\"\",\"max_scale\":\"\",\"min_house_count\":\"\",\"max_house_count\":\"\",\"mvi_ymd\":\"\",\"bubdong_code\":\"0000000000\"}",
+    "body": "{\"isSuccess\":true,\"result\":{\"total_count\":2,\"list\":[{\"build_dtl_cd\":6028430,\"supp_cd\":9048429,\"build_nm\":\"백석시그니처자이1단지\",\"bubdong_code\":\"4413310300\",\"address\":\"충청남도 천안시 서북구 백석동\",\"min_price\":384400000,\"max_price\":676000000,\"supp_bclass\":\"G\",\"bclass\":\"IA01\",\"bclass_nm\":\"아파트\",\"supp_proc_step\":\"C12\",\"supp_proc_step_nm\":\"분양중\",\"supp_sclass\":\"민간분양\",\"house_supp_cnt\":252,\"total_house_cnt\":854,\"recruit_date\":\"2026-06-05\",\"pyper_price\":17426179,\"preview_image\":\"\",\"schdl_info\":{\"schdl_cd\":\"731\",\"schdl_title\":\"사후접수당첨자계약\",\"start_date\":\"2026-07-29\",\"end_date\":\"2026-07-29\"},\"xpos\":\"127.118043\",\"ypos\":\"36.8288768\",\"ad_marker_info\":{}},{\"build_dtl_cd\":6028431,\"supp_cd\":9048430,\"build_nm\":\"백석시그니처자이2단지\",\"bubdong_code\":\"4413310300\",\"address\":\"충청남도 천안시 서북구 백석동\",\"min_price\":523900000,\"max_price\":583900000,\"supp_bclass\":\"G\",\"bclass\":\"IA01\",\"bclass_nm\":\"아파트\",\"supp_proc_step\":\"C12\",\"supp_proc_step_nm\":\"분양중\",\"supp_sclass\":\"민간분양\",\"house_supp_cnt\":261,\"total_house_cnt\":320,\"recruit_date\":\"2026-06-05\",\"pyper_price\":17253545,\"preview_image\":\"\",\"schdl_info\":{\"schdl_cd\":\"731\",\"schdl_title\":\"사후접수당첨자계약\",\"start_date\":\"2026-07-29\",\"end_date\":\"2026-07-29\"},\"xpos\":\"127.1168172\",\"ypos\":\"36.826903\",\"ad_marker_info\":{}}]}}"
+  },
+  {
+    "method": "POST",
+    "url": "https://pre.land.naver.com/api/region/gps",
+    "status": 200,
+    "postData": "{\"ypos\":\"36.8288768\",\"xpos\":\"127.1153857\"}",
+    "body": "{\"isSuccess\":true,\"result\":{\"bubdong_code\":\"4413310300\",\"disp_level\":\"3\",\"sido\":\"충남\",\"sido_basic\":\"충청남도\",\"sido_basic1\":\"충청남도\",\"gugun\":\"천안시 서북구\",\"bubdong\":\"백석동\",\"xpos\":\"127.11605348979238\",\"ypos\":\"36.82657815408151\",\"polygon\":\"36.83763039547145,127.11912971079724|36.83796639980139,127.11876482179383|36.83555432388533,127.11720146079989|36.837713757721595,127.11089078687783|36.83713929218827,127.10922081034474|36.83566953722172,127.10855224917563|36.836426181930406,127.10720910150452|36.83622642372086,127.10634709301091|36.83648257603127,127.10563282241408|36.83395999137586,127.1030854986955|36.83239507408783,127.10250114384083|36.83164764558589,127.10087156932774|36.83048761969417,127.10088348619931|36.828600245354544,127.10170424914621|36.827261539544146,127.10058470960355|36.825344695194765,127.10187759918009|36.82460222461927,127.10472145917623|36.822336314526936,127.1064488939684|36.82194788815648,127.10745715651099|36.81973014271045,127.1065444494448|36.81864857677232,127.10709880685827|36.81851677344836,127.11010898156322|36.82034031055645,127.1123190305321|36.821132989927314,127.11277472695674|36.82078255155625,127.11293297614014|36.820303719056085,127.11258064073307|36.81853580923488,127.11302253857232|36.81794711704628,127.11279556855804|36.816213386002026,127.1161971590997|36.81587292626656,127.11930257316915|36.8149879450627,127.1197203942118|36.8150963348951,127.12043719457161|36.816289166700024,127.12182764975265|36.81709434553511,127.12406483119781|36.81786636806709,127.12521018054983|36.817790671350515,127.12655638730341|36.81876077136865,127.12810045128406|36.8209185315114,127.12876255350184|36.8227007874122,127.13052453136392|36.82399713867077,127.12954038948618|36.82425884232516,127.13003998378508|36.82543662890114,127.13026635340003|36.82566595194769,127.13077564531862|36.824502626834,127.12712190010006|36.834013494852876,127.1272942964577|36.8350662561703,127.12784043341553|36.835975640666625,127.12667700722562|36.83667866167869,127.12641218424999|36.83610010491147,127.12460401966669|36.83707762715094,127.12317179740535|36.837791533455416,127.12101772117171|36.83763039547145,127.11912971079724\"}}"
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/50688-50943.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/50944-51199.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/51456-51711.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/52224-52479.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/52480-52735.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/52736-52991.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/53248-53503.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/53504-53759.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/53760-54015.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/54272-54527.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/54528-54783.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/54016-54271.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/54784-55039.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/55040-55295.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/46592-46847.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/47616-47871.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/49920-50175.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/51200-51455.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/45056-45311.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://map.pstatic.net/resource/api/v2/font/sdf/NotoSansCJKkr-Medium-Complete/46336-46591.pbf",
+    "status": 200,
+    "postData": null,
+    "body": null
+  }
+]

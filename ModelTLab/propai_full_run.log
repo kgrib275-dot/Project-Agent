@@ -1,0 +1,20 @@
+
+[1/4] 모델 로드: LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct (fp32, CPU)
+[ERROR] `cache_position` is part of ExaoneModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in C:\Users\USER\.cache\huggingface\modules\transformers_modules\LGAI_hyphen_EXAONE\EXAONE_hyphen_3_dot_5_hyphen_2_dot_4B_hyphen_Instruct\ccce25bd39c141fe053e0bc75818a8f5fe962802\modeling_exaone.py.
+[ERROR] `cache_position` is part of ExaoneForCausalLM.forward's signature, but not documented. Make sure to add it to the docstring of the function in C:\Users\USER\.cache\huggingface\modules\transformers_modules\LGAI_hyphen_EXAONE\EXAONE_hyphen_3_dot_5_hyphen_2_dot_4B_hyphen_Instruct\ccce25bd39c141fe053e0bc75818a8f5fe962802\modeling_exaone.py.
+      로드 후 RAM 사용: 3.2GB
+
+[2/4] LoRA 어댑터 적용
+      r=8, alpha=16, dropout=0.05
+      target_modules=['q_proj', 'k_proj', 'v_proj', 'out_proj', 'c_fc_0', 'c_fc_1', 'c_proj']
+      전체 파라미터: 2416.3M
+      학습 가능 파라미터: 11.00M (0.46%)
+
+[3/4] 데이터셋 로드: C:\Users\USER\Desktop\Project Agent\ModelTLab\finetune\dataset\propai_instructions.jsonl
+      총 540개 샘플 로드 완료 (전체 데이터셋 중 트라이얼용 일부)
+
+[4/4] 학습 시작
+      Epochs: 1, Batch: 1, Grad Accum: 8
+      유효 배치 크기: 8
+      LR: 0.0002, Max Seq Len: 256
+      기존 체크포인트에서 재개: C:\Users\USER\Desktop\Project Agent\ModelTLab\finetune\outputs\propai_full\checkpoint-5

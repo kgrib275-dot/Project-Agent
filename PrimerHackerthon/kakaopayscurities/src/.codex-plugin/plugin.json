@@ -1,0 +1,68 @@
+{
+  "schema_version": "v1",
+  "plugin_name": "kakaopayscurities-advisor",
+  "display_name": "카카오페이증권 AI 투자 어드바이저",
+  "description": "유저의 마이데이터 소비 내역을 분석하여 개인 맞춤형 소액 적립식 포트폴리오를 자율 자문하는 하이브리드 금융 에이전트",
+  "version": "1.0.0",
+  "skill_ref": "../../SKILL.md",
+  "api": {
+    "base_url": "http://localhost:8000",
+    "auth": "none"
+  },
+  "tools": [
+    {
+      "name": "get_user_investment_profile",
+      "description": "유저의 투자 성향 등급(risk_grade)과 이번 달 가용 투자 예산을 반환한다. 포트폴리오 추천 전에 반드시 호출하여 risk_grade_verified 여부를 확인해야 한다.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "user_id": {
+            "type": "string",
+            "description": "조회할 유저의 고유 ID (예: user_001)"
+          }
+        },
+        "required": ["user_id"]
+      },
+      "endpoint": "/user/{user_id}/profile",
+      "method": "GET"
+    },
+    {
+      "name": "analyze_spending_and_match_stocks",
+      "description": "유저의 비정형 소비 내역을 산업 카테고리로 파싱하고, 위험 등급 기반 Hard Filtering을 적용한 후 소액 분산 적립식 포트폴리오와 주 단위 예산 배열을 반환한다. 반환된 수치를 LLM이 절대 재계산하거나 변형하지 말 것.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "user_id": {
+            "type": "string",
+            "description": "유저 고유 ID"
+          },
+          "spending_logs": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "비정형 카드 결제 내역 텍스트 배열 (예: ['카카오T 대리', '배달의민족', '넷플릭스'])"
+          }
+        },
+        "required": ["user_id", "spending_logs"]
+      },
+      "endpoint": "/analyze",
+      "method": "POST"
+    },
+    {
+      "name": "get_cross_selling_benefit",
+      "description": "매칭된 산업 카테고리에 해당하는 카카오 그룹사 주주 우대 쿠폰 및 혜택 목록을 반환한다.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "matched_sectors": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "analyze_spending_and_match_stocks에서 반환된 matched_sectors 배열"
+          }
+        },
+        "required": ["matched_sectors"]
+      },
+      "endpoint": "/benefits",
+      "method": "POST"
+    }
+  ]
+}

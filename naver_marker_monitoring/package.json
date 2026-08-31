@@ -1,0 +1,12 @@
+{
+  "name": "naver_marker_monitoring",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Monitor for Npay real-estate map (fin.land.naver.com) marker/listing changes",
+  "scripts": {
+    "capture": "node scripts/capture-network.js"
+  },
+  "dependencies": {
+    "playwright-core": "^1.62.0"
+  }
+}

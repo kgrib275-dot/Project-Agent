@@ -1,0 +1,32 @@
+{
+  "webhooks": [
+    {
+      "name": "기본 웹훅",
+      "url": "https://default80e83d6948bb4d8ba2c65c9135cac1.fc.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/dbb0258902a44fa79f8dfe929bd7b2c6/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=E0xicdHMhG9PU44v9n34Pjtn_ne0t1toOwHsOZEs6HI",
+      "enabled": false
+    },
+    {
+      "name": "김성환",
+      "url": "https://default80e83d6948bb4d8ba2c65c9135cac1.fc.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/dbb0258902a44fa79f8dfe929bd7b2c6/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=E0xicdHMhG9PU44v9n34Pjtn_ne0t1toOwHsOZEs6HI",
+      "enabled": true
+    }
+  ],
+  "schedule": {
+    "enabled": false,
+    "times": [
+      "00:00"
+    ],
+    "interval": "hourly",
+    "days": "all"
+  },
+  "keywords": [
+    "추가",
+    "2차",
+    "수시",
+    "모집",
+    "인공지능",
+    "AI",
+    "학과"
+  ],
+  "date_range": "오늘만"
+}

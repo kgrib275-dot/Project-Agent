@@ -1,0 +1,63 @@
+{
+  "mcpServers": {
+    "musinsa-analytics-bridge": {
+      "command": "python",
+      "args": ["vector_db_mock.py"],
+      "cwd": "${workspaceFolder}/src",
+      "description": "무신사 하이브리드 핏 검색 엔진 — 1차 메타데이터 필터링 + 2차 코사인 유사도 벡터 검색을 수행하는 로컬 Python MCP 서버. vector_db_mock.py를 엔트리포인트로 사용하여 Codex 에이전트 환경과 로컬 파이썬 실행 레이어를 연결합니다.",
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "LOG_DIR": "${workspaceFolder}/logs"
+      },
+      "tools": [
+        {
+          "name": "search_fit_reviews",
+          "description": "유저의 키/몸무게 및 자연어 스타일 질의를 기반으로 무신사 후기 DB에서 최적 핏 리뷰를 하이브리드 검색합니다. 1차 메타데이터 필터 → 2차 벡터 유사도 순으로 처리됩니다.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "user_height": {
+                "type": "number",
+                "description": "유저 키 (cm 단위, 예: 175)"
+              },
+              "user_weight": {
+                "type": "number",
+                "description": "유저 몸무게 (kg 단위, 예: 68)"
+              },
+              "user_query": {
+                "type": "string",
+                "description": "유저의 자연어 스타일 질의 (예: '허벅지는 여유있고 밑단은 크롭하게 입고 싶어')"
+              },
+              "query_vector": {
+                "type": "array",
+                "items": { "type": "number" },
+                "description": "질의 텍스트의 임베딩 벡터 (4차원, 생략 시 기본 벡터 사용)"
+              }
+            },
+            "required": ["user_height", "user_weight", "user_query"]
+          }
+        },
+        {
+          "name": "log_interaction",
+          "description": "추천 인터랙션 결과를 텔레메트리 JSONL 로그로 적재합니다. 구매/반품 downstream 지표 포함.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "session_id": { "type": "string" },
+              "user_id": { "type": "string" },
+              "product_id": { "type": "string" },
+              "user_query": { "type": "string" },
+              "matched_review_ids": {
+                "type": "array",
+                "items": { "type": "string" }
+              },
+              "is_purchased": { "type": "integer", "enum": [0, 1] },
+              "is_returned": { "type": "integer", "enum": [0, 1] }
+            },
+            "required": ["session_id", "user_id", "product_id", "user_query", "matched_review_ids"]
+          }
+        }
+      ]
+    }
+  }
+}

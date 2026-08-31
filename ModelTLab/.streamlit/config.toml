@@ -1,0 +1,15 @@
+[server]
+port = 3010
+headless = true
+address = "0.0.0.0"
+fileWatcherType = "none"
+
+[client]
+showSidebarNavigation = false
+
+[theme]
+base = "dark"
+backgroundColor = "#1C1B1A"
+secondaryBackgroundColor = "#211F1E"
+textColor = "#CCCAC8"
+primaryColor = "#D4956A"

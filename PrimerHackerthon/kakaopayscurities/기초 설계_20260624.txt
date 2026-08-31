@@ -1,0 +1,53 @@
+# Role & Objective
+너는 카카오페이증권의 차세대 AX(AI 전환) 아키텍트다. 유저의 실시간 카드 결제 내역(MyData 비정형 텍스트)을 분석하여 소비 성향을 파악하고, 엄격한 금융 규제(Compliance) 가이드라인 안에서 개인 맞춤형 소액 적립식 투자 포트폴리오를 자율 자문 및 설계하는 '하이브리드 금융 에이전트 시스템'을 구축해야 한다.
+
+이 시스템은 최종적으로 카카오 그룹사(커머스, 모빌리티 등)와의 '주주 우대 크로스 셀링(Cross-selling) 생태계'로 확장 가능한 데이터 구조를 가집니다.
+
+---
+
+# System Architecture & Data Flow
+
+[Step 1. 소비 텍스트 입력 및 정형화]
+- 유저의 실시간 카드 결제 로그(비정형 텍스트: 예: "카카오T 대리", "배달의민족", "넷플릭스")가 들어오면, 시스템은 이를 '산업 카테고리'로 파싱합니다.
+
+[Step 2. 백엔드 사전 필터링 및 연산 (Hard Rules)]
+- LLM의 할루시네이션을 방지하기 위해, 파이썬 백엔드(`vector_db_mock.py`)에서 유저의 투자 위험 성향 등급(user_risk_grade)을 조회하여 투자 제한 종목을 1차 마스킹(Hard Filtering)합니다.
+- 매핑된 산업 카테고리와 매칭되는 추천 종목/ETF 리스트의 가중치 행렬 및 소액 분산 적립식 예산 배열 연산을 파이썬 단에서 먼저 정확하게 수행합니다.
+
+[Step 3. Codex Context 주입 및 프레젠테이션]
+- 연산이 끝난 정형 데이터 배열과 크로스 셀링 쿠폰 타겟팅 정보를 LLM(Codex)에 컨텍스트로 넘깁니다.
+- Codex는 `SKILL.md` 규칙에 따라 정확하고 신뢰감 있는 금융 리포트 및 카카오톡 인터랙션 뷰를 렌더링합니다.
+
+[Step 4. 에이전틱 궤적 로깅]
+- 최종 추천 및 유저의 인터랙션 결과는 `logger.py`를 통해 구조화된 JSON 스키마로 파일 시스템에 적재됩니다.
+
+---
+
+# Implementation Specifications
+
+## 1. Back-end Core (`vector_db_mock.py`)
+파이썬으로 작성하며, 다음 기능을 가진 가상 데이터베이스 및 연산 모듈을 구현하세요.
+- `get_user_investment_profile(user_id)`: 유저의 투자 성향 등급(안정형/공격투자형 등) 및 가용 예산 반환.
+- `analyze_spending_and_match_stocks(spending_logs, risk_grade)`: 
+  - 비정형 소비 내역을 분석하여 관련 산업군(모빌리티, 푸드테크, 미디어 등) 도출.
+  - 위험 등급에 필터링된 안전한 종목/ETF 매칭 및 소액 분산 적립식 예산 배열(`[Week1, Week2, Week3, Week4]`) 계산.
+- `get_cross_selling_benefit(matched_sectors)`: 매칭된 종목의 카카오 그룹사(카카오T, 카카오톡 쇼핑하기 등) 연계 주주 우대 혜택/쿠폰 정보 매핑.
+
+## 2. Telemetry Logger (`logger.py`)
+에이전트의 판단 근거와 신뢰성 검증을 위해 JSONL 포맷으로 로그를 적재하는 모듈을 구현하세요.
+- 로그 스키마 필수 필드: `timestamp`, `user_id`, `risk_grade_verified` (True/False), `input_spending_keywords`, `allocated_portfolio_array`, `cross_selling_target_group`, `agent_execution_time_ms`.
+
+## 3. Prompt Execution Guideline (`SKILL.md`)
+Codex가 유저에게 리포트를 출력할 때 엄격히 준수해야 하는 규칙 마크다운입니다.
+- 금융 전문 매체 수준의 신뢰감 있고 간결한 어조(Professional Tone)를 유지할 것.
+- 숫자가 들어간 시계열 예산 배열 및 포트폴리오 비율은 백엔드가 넘겨준 데이터를 절대 왜곡하거나 임의 연산하지 말고 그대로 출력할 것.
+- **[출력 포맷 가이드라인]:**
+  ### 📊 [카카오페이증권 AI] 마이데이터 기반 자산 분석 리포트
+  - **소비 트렌드 분석:** 유저의 소비 쏠림 현상 요약
+  - **맞춤형 자율 포트폴리오 추천:** (종목명, 비중%, 주 단위 적립 예산 추이 테이블)
+  - **주주 우대 혜택 (카카오 생태계 연계):** "해당 포트폴리오 투자 시 제공되는 카카오 그룹사 쿠폰/혜택 안내"
+
+---
+
+# Deliverables
+위 스펙을 완벽히 만족하는 `vector_db_mock.py`, `logger.py`의 완전한 Python 코드와, 에이전트를 가동하기 위한 `SKILL.md` 프롬프트 세트를 작성해 주세요. 코드 내에 주석을 상세히 달아 하이브리드 아키텍처의 구동 원리를 명시하세요.

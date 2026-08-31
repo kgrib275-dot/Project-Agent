@@ -1,0 +1,42 @@
+[submodule "AgentPortal"]
+	path = AgentPortal
+	url = https://github.com/kgrib275-dot/PAI_AgentPortal.git
+[submodule "GosiAgent"]
+	path = GosiAgent
+	url = https://github.com/kgrib275-dot/PAI_GosiAgent.git
+[submodule "gov_kr"]
+	path = gov_kr
+	url = https://github.com/kgrib275-dot/PAI_GovKr.git
+[submodule "LexAgent"]
+	path = LexAgent
+	url = https://github.com/kgrib275-dot/PAI_LexAgent.git
+[submodule "local_sonar_test"]
+	path = local_sonar_test
+	url = https://github.com/kgrib275-dot/PAI_SonarGuard.git
+[submodule "MarketInsight"]
+	path = MarketInsight
+	url = https://github.com/kgrib275-dot/PAI_MarketInsight.git
+[submodule "PolicyAgent"]
+	path = PolicyAgent
+	url = https://github.com/kgrib275-dot/PAI_PolicyAgent.git
+[submodule "ProptierAI"]
+	path = ProptierAI
+	url = https://github.com/kgrib275-dot/PAI_pwc.git
+[submodule "aipartner/P_01"]
+	path = aipartner/P_01
+	url = https://github.com/proptierShkim1/AiPartner.git
+[submodule "JAVA/P_01"]
+	path = JAVA/P_01
+	url = https://github.com/kgrib275-dot/PAI_JavaBoard.git
+[submodule "ModelFineLab"]
+	path = ModelFineLab
+	url = https://github.com/proptierShkim1/ModelFineLab.git
+[submodule "AiAxRadar"]
+	path = AiAxRadar
+	url = https://github.com/proptierShkim1/AiAxRadar.git
+[submodule "hana_p"]
+	path = hana_p
+	url = https://github.com/proptierShkim1/Proptier_news.git
+[submodule "day_work_system_6"]
+	path = day_work_system_6
+	url = https://github.com/proptierShkim1/day_work_system_6.git

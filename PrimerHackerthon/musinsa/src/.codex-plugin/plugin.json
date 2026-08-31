@@ -1,0 +1,17 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "무신사 멀티모달 핏 매처",
+  "name_for_model": "musinsa_multimodal_fit_matcher",
+  "description_for_human": "유저의 체형(키/몸무게)과 자연어 스타일 질의를 기반으로 무신사 실 구매 후기의 Vision 핏 벡터 및 텍스트 임베딩을 하이브리드 검색하여 최적 핏 사이즈와 실루엣 가이드를 제공합니다.",
+  "description_for_model": "이 플러그인은 무신사 레거시 인프라 부하를 방지하기 위한 2단계 하이브리드 검색 시스템입니다. 1단계: 유저의 정형 신체 스펙(키/몸무게)을 B-Tree 인덱스 기반 메타데이터 하드 필터로 검색 모수를 급격히 축소합니다. 2단계: 사전 비동기 배치로 처리된 Vision 핏 장력 벡터와 리뷰 텍스트 임베딩에 대해 코사인 유사도 벡터 검색을 수행하여 최정합 후기를 반환합니다. 추천 이후 [질문-구매-반품] 지표를 JSONL 텔레메트리 로그로 비동기 적재하여 AI 가중치 자율 보정(Self-Correction)을 위한 Closed-Loop 아키텍처를 구성합니다. 사용 시 반드시 1차 메타데이터 필터 → 2차 벡터 검색 → 텔레메트리 로깅 순서를 준수하십시오.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "http://localhost:9500/openapi.json"
+  },
+  "logo_url": "http://localhost:9500/logo.png",
+  "contact_email": "ax-hackathon@musinsa.com",
+  "legal_info_url": "http://localhost:9500/legal"
+}

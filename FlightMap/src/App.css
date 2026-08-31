@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  height: 100%;
+  background: #060f1d;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  padding: 2rem 1rem;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #e7edf5;
+}
+
+.header {
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.4rem, 3vw, 2.1rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.header p {
+  margin: 0;
+  color: #8fa3bd;
+  font-size: 0.95rem;
+}
+
+.map-wrap {
+  width: min(960px, 92vw);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255,255,255,0.06);
+}
+
+.map-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.country {
+  fill: #16324f;
+  stroke: #274865;
+  stroke-width: 0.5;
+}
+
+.leg-line {
+  fill: none;
+  stroke: #3d5b7c;
+  stroke-width: 1.6;
+  stroke-dasharray: 6 5;
+  opacity: 0.55;
+}
+
+.leg-line.leg-active {
+  stroke: #4fd1ff;
+  filter: url(#glow);
+  opacity: 0.95;
+}
+
+.city-dot {
+  fill: #ffd166;
+}
+
+.city-ring {
+  fill: none;
+  stroke: #ffd166;
+  stroke-width: 1;
+  opacity: 0.5;
+}
+
+.city-label {
+  fill: #f4f7fb;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.city-code {
+  fill: #8fa3bd;
+  font-size: 10px;
+}
+
+.plane path {
+  fill: #ff5c7a;
+  filter: url(#glow);
+}
+
+.legend {
+  display: flex;
+  align-items: center;
+  color: #8fa3bd;
+  font-size: 0.85rem;
+}
+
+.legend .dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ffd166;
+  margin-right: 0.4rem;
+}
+
+.legend .line-sample {
+  display: inline-block;
+  width: 20px;
+  height: 2px;
+  background: #4fd1ff;
+  margin-right: 0.4rem;
+}
